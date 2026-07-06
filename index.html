@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="hello7.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ThreatScope</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background: #090d16; color: #fff; line-height: 1.6; }
+
+        /* Navigation Bar */
+
+        /* Hero Section */
+        .hero {
+    height: 80vh;
+    /* Use url() instead of src() and provide the local filename */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hello4.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; color: #6366f1; }
+
+        /* About Section */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 80px 10%; align-items: center; }
+        
+        /* Creator Image Styling */
+        .creator-image img {
+            width: 100%;
+            border-radius: 20px;
+            border: 2px solid #6366f1;
+        }
+
+        .text-content h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        .text-content p { margin-bottom: 20px; color: #cbd5e1; }
+        .cta-btn { display: inline-block; padding: 15px 30px; background: #6366f1; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav class="main-navbar">
+    <div class="logo">THREAT//SCOPE</div>
+    <div class="nav-links">
+        <a href="mainfile.html" class="nav-link">Risk Checker</a>
+        <a href="about.html" class="nav-link">About Project</a>
+        <a href="index.html" class="nav-link">About Us</a>
+        <a href="articles.html" class="nav-link">Articles</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+</nav>
+
+    <section class="hero">
+        <h1 style="color:rgb(64, 189, 235)">ThreatScope</h1>
+        <p style="font-size:25px">By Delhi Public School, Kolar Road, Bhopal </p>
+    </section>
+
+    <section class="about-grid">
+        <!-- Image added to the left side of the grid -->
+        <div class="creator-image">
+            <img src="hello3.jpg" alt="Creators">
+        </div>
+        
+        <div class="text-content">
+            <h2>Meet the Creators</h2>
+            <p>We are <strong>Aarav Dev</strong> and <strong>Rupin Kumar Chadokar</strong>, students of class <strong>IX-A</strong> at <strong>Delhi Public School, Kolar Road, Bhopal</strong>.</p>
+            <p>Today we're excited to present our cybersecurity project, <b>ThreatScope</b>. In today's digital world, our online identities are protected by something as simple as a password. Yet every day, millions of accounts are compromised due to weak passwords and data breaches, often without users even realizing they're at risk.
+<br><br>
+That's where <b>ThreatScope</b> comes in.
+<br><br>
+<b>ThreatScope</b> is a cybersecurity platform designed to help users understand and improve their digital security. It analyzes the strength of your password, helping you identify whether it's strong enough to resist common attacks. It also checks whether your email address has ever appeared in a known data breach, allowing you to take action before your accounts are compromised.
+<br><br>
+Our goal is simple: to spread cybersecurity awareness and encourage safer online habits through an easy-to-use, informative platform.</p>
+            <a href="mainfile.html" class="cta-btn">Launch Risk Checker</a>
+        </div>
+    </section>
+<div class="cursor"></div>
+
+    <script>
+    const cursor = document.querySelector(".cursor");
+
+    document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+    });
+    </script>
+    <footer class="footer">
+    <div class="footer-content">
+        <h3>ThreatScope</h3>
+        <p>Advanced Password Security & Data Breach Detection Platform.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Articles</a>
+            <a href="mainfile.html">Risk Checker</a>
+            <a href="about.html">About Project</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ThreatScope. All Rights Reserved.<br>
+            Designed & Developed by <strong>Aarav Dev</strong> and <strong>Rupin Kumar Chadokar</strong>..
+        </p>
+    </div>
+</footer>
+</body>
+</html>

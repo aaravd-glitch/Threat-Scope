@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="hello7.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ThreatScope</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background: #090d16; color: #fff; min-height: 100vh; padding-top: 100px; }
+
+        /* Navigation Bar 
+        /* Content Container */
+        .container {
+            max-width: 600px; margin: 0 auto; padding: 40px;
+            background: rgba(15, 23, 42, 0.75); border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.08); text-align: center;
+        }
+        h1 { color: #6366f1; margin-bottom: 20px; }
+        p { color: #cbd5e1; margin-bottom: 30px; }
+        .contact-info { margin-bottom: 30px; }
+        .contact-info p { margin: 10px 0; font-weight: bold; }
+        .map-wrapper { position: relative; }
+    </style>
+</head>
+<body>
+
+    <nav class="main-navbar">
+    <div class="logo">THREAT//SCOPE</div>
+    <div class="nav-links">
+        <a href="mainfile.html" class="nav-link">Risk Checker</a>
+        <a href="about.html" class="nav-link">About Project</a>
+        <a href="index.html" class="nav-link">About Us</a>
+        <a href="articles.html" class="nav-link">Articles</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+</nav>
+
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have questions about Threat Scope or want to collaborate? Reach out to the creators at Delhi Public School, Kolar Road, Bhopal.</p>
+        
+        <div class="contact-info">
+            <p>Aarav Dev: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamfeelinglucky100@gmail.com&su=Hello" target="_blank">Email Me via Gmail</a></p>
+            <p>Rupin Kumar Chadolar: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rupinkumarchadokar@gmail.com&su=Hello" target="_blank">Email Me via Gmail</a></p>
+            <form action="https://formspree.io/f/xqevgkae" method="POST" style="display: flex; flex-direction: column; gap: 15px; margin-top: 30px; text-align: left;">
+            <input type="text" name="name" placeholder="Your Name" required style="padding: 12px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: white;">
+            <input type="email" name="email" placeholder="Your Email" required style="padding: 12px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: white;">
+            <textarea name="message" rows="5" placeholder="Your Feedback" required style="padding: 12px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: white;"></textarea>
+            <button type="submit" style="padding: 12px; background: #6366f1; border: none; border-radius: 8px; color: white; font-weight: bold; cursor: pointer;">Send Feedback</button>
+        </form>
+            <div class="minimap-container" style="width: 300px; height: 250px; border-radius: 8px; overflow: hidden; border: 1px solid #ddd; margin: 20px auto;">
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3665.807759883652!2d77.3964628!3d23.1576999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c44a073baa9e9%3A0x631bb328a32d81f4!2sDelhi%20Public%20School%20Kolar%20Road%2C%20Bhopal!5e0!3m2!1sen!2sin!4v1719900000000!5m2!1sen!2sin" 
+                        width="300" 
+                        height="250" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+            
+            <a href="#" style="color: #6366f1; text-decoration: none; font-size: 0.9rem;">Get directions to Delhi Public School, Kolar Road</a>
+        </div>
+        
+        <p style="font-size: 0.9rem; margin-top: 20px;">We look forward to hearing your feedback and improving our cybersecurity tools together.</p>
+    </div>
+
+    <!-- All your website content -->
+
+    <div class="cursor"></div>
+
+    <script>
+    const cursor = document.querySelector(".cursor");
+
+    document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+    });
+    </script>
+    <footer class="footer">
+    <div class="footer-content">
+        <h3>ThreatScope</h3>
+        <p>Advanced Password Security & Data Breach Detection Platform.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Articles</a>
+            <a href="mainfile.html">Risk Checker</a>
+            <a href="about.html">Our Project</a>
+            <a href="intro.html">About us</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ThreatScope. All Rights Reserved.<br>
+            Designed & Developed by <strong>Aarav Dev</strong> and <strong>Rupin Kumar Chadokar</strong>.
+        </p>
+    </div>
+</footer>
+</body>
+</html>

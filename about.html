@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="hello7.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Profile | ThreatScope</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #05070f, #0c0b1a, #04060a, #14041f);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #f3f4f6; 
+            padding: 20px; 
+            display: flex; flex-direction: column; align-items: center;
+            /* Added padding-top to ensure content clears the fixed navbar */
+            padding-top: 120px; 
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="main-navbar">
+    <div class="logo">THREAT//SCOPE</div>
+    <div class="nav-links">
+        <a href="mainfile.html" class="nav-link">Risk Checker</a>
+        <a href="about.html" class="nav-link">About Project</a>
+        <a href="index.html" class="nav-link">About Us</a>
+        <a href="articles.html" class="nav-link">Articles</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+</nav>
+
+    <div class="container">
+        <h2 class="section-title">Our Operational Profile</h2>
+        <p class="about-text">
+            <b>ThreatScope</b> was developed to give users visibility into the mechanics of their online identities. Modern networks constantly trace silent profiles—often called "data shadows"—which contain behavioral identifiers, hardware signatures, and telemetry patterns.
+        </p>
+        <p class="about-text">
+            Our mission is completely centered around transparency. This suite evaluates common vulnerabilities locally on your device to show you how small settings changes drastically alter your profile exposure score.
+        </p>
+
+         <p class="about-text">
+            We have taken a API key for the data breach system, which is taken from the website <a href="https://www.xposedornot.com" target="_blank" rel="noopener noreferrer">XposedOrNot.com</a><br>
+            To directly visit the API section go to <a href="https://xposedornot.com/api_doc?utm_source=chatgpt.com">XposedOrnot API</a>   
+        </p>
+
+        <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 30px 0;">
+
+        <h3 style="font-size: 14px; font-weight: 700; color: #818cf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">■ What makes us standout? (Interactive)</h3>
+        <p style="font-size: 13px; color: #64748b; margin-bottom: 20px;">Hover over or tap a card to query our development criteria:</p>
+
+        <div class="pillars-grid">
+            <div class="pillar-card" onclick="alert('Local isolation verified. This module processes inputs entirely inside your local sandbox environments.')">
+                <div class="pillar-icon" style="color: #34d399;font-size: medium;">■</div>
+                <div class="pillar-title"><b>Zero-Server Storage</b></div>
+                <div class="pillar-desc">Your security configurations are evaluated strictly at the local level. No data is stored in our database or is with the developers.</div>
+            </div>
+
+            <div class="pillar-card" onclick="alert('Normalization loops ensure that minor security additions register as meaningful systemic risk improvements.')">
+                <div class="pillar-icon" style="color: #818cf8;font-size:medium">▲</div>
+                <div class="pillar-title"><b>Dynamic Normalization</b></div>
+                <div class="pillar-desc">Complex parameters translate cleanly into a responsive user framework using using simple language for ease of use.</div>
+            </div>
+
+            <div class="pillar-card" onclick="alert('All linked sources align natively with verified specifications established by internet engineers.')">
+                <div class="pillar-icon" style="color: #6366f1;font-size: medium;">◆</div>
+                <div class="pillar-title"><b>Articles Included</b></div>
+                <div class="pillar-desc">We have also included articles in our website, this allows users to see their privacy score along with reading about data breaches and password managing</div>
+            </div>
+        </div>
+    </div>
+    <div style="margin-top: 40px; text-align: center;">
+            <img src="hello.jpg" alt="Operational Overview" style="max-width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
+        </div>
+
+    <!-- All your website content -->
+
+    <div class="cursor"></div>
+
+    <script>
+    const cursor = document.querySelector(".cursor");
+
+    document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+    });
+    </script>
+    <footer class="footer">
+    <div class="footer-content">
+        <h3>ThreatScope</h3>
+        <p>Advanced Password Security & Data Breach Detection Platform.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Articles</a>
+            <a href="mainfile.html">Risk Checker</a>
+            <a href="intro.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ThreatScope. All Rights Reserved.<br>
+            Designed & Developed by <strong>Aarav Dev</strong> and <strong>Rupin Kumar Chadokar</strong>.
+        </p>
+    </div>
+</footer>
+</body>
+</html>
